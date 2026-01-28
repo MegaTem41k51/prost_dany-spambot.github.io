@@ -1,0 +1,8 @@
+TwitchBotController/
+├── README.md
+├── requirements.txt
+├── main.py
+├── bot_settings.json
+├── start.bat
+├── start.sh
+└── .gitignore

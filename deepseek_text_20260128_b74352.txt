@@ -1,0 +1,8 @@
+
+### 2. **requirements.txt**
+
+```txt
+twitchio==2.6.0
+asyncio==3.4.3
+pywin32>=305 ; sys_platform == 'win32'
+winshell>=1.0.0 ; sys_platform == 'win32'
